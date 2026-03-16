@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .a {
+        font-size: 27.07px;
+        font-family: BalooThambi-Regular, Baloo Thambi;
+      }
+
+      .a, .b, .c, .d {
+        fill: #1d1d1d;
+      }
+
+      .b, .c {
+        stroke: #1d1d1d;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .b {
+        stroke-width: 3px;
+      }
+
+      .c {
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <title>Splash-Wars-Skills</title>
+  <g>
+    <text class="a" transform="translate(16 60.75)">XP</text>
+    <g>
+      <rect class="b" x="17.09" y="24.28" width="17.73" height="11.47" transform="translate(-13.62 27.14) rotate(-45)"/>
+      <rect class="b" x="29.24" y="14.56" width="7.65" height="16.68" transform="translate(-6.51 30.09) rotate(-45)"/>
+      <rect class="c" x="45.48" y="4.12" width="1.46" height="11.27" transform="translate(6.64 35.53) rotate(-45)"/>
+      <rect class="b" x="23" y="7" width="3.62" height="15.29" transform="translate(-3.09 21.84) rotate(-45)"/>
+      <g>
+        <rect class="d" x="26.92" y="10.88" width="22.54" height="2.41" transform="translate(2.64 30.54) rotate(-45)"/>
+        <rect class="d" x="32.61" y="16.57" width="22.54" height="2.41" transform="translate(0.28 36.24) rotate(-45)"/>
+        <rect class="d" x="29.77" y="13.72" width="22.54" height="2.41" transform="translate(1.46 33.39) rotate(-45)"/>
+      </g>
+      <rect class="b" x="16.17" y="20.66" width="3.62" height="15.29" transform="translate(-14.75 21.01) rotate(-45)"/>
+    </g>
+  </g>
+</svg>

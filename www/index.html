@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+	<link rel="apple-touch-icon" sizes="57x57" href="apple-touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="apple-touch-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="apple-touch-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="apple-touch-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152x152.png">
+	<link rel="icon" type="image/png" href="favicon-196x196.png" sizes="196x196">
+	<link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
+	<link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32">
+	<link rel="icon" type="image/png" href="favicon-16x16.png" sizes="16x16">
+	<link rel="icon" type="image/png" href="favicon-128.png" sizes="128x128">
+	<link rel="manifest" href="/manifest.json">
+	<meta name="description" content="Shoot enemy ships, paint the territory and get to the top of the ranking in this frenetic online shooter game!">
+	<meta name="application-name" content="Splash Wars">
+	<meta name="msapplication-TileColor" content="#FFFFFF">
+	<meta name="msapplication-TileImage" content="mstile-144x144.png">
+	<meta name="msapplication-square70x70logo" content="mstile-70x70.png">
+	<meta name="msapplication-square150x150logo" content="mstile-150x150.png">
+	<meta name="msapplication-wide310x150logo" content="mstile-310x150.png">
+	<meta name="msapplication-square310x310logo" content="mstile-310x310.png">
+	<meta property="og:title" content="Splash Wars">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://splashwars.io/">
+	<meta property="og:image" content="https://splashwars.io/assets/img/ogimage.png">
+	<meta property="og:description" content="Shoot enemy ships, paint the territory and get to the top of the ranking in this frenetic online shooter game!">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:site" content="@thenameisflic">
+	<meta name="twitter:title" content="Splash Wars">
+	<meta name="twitter:description" content="Shoot enemy ships, paint the territory and get to the top of the ranking in this frenetic online shooter game!">
+	<meta name="twitter:image" content="https://splashwars.io/assets/img/ogimage.png">
+	<title>Splash Wars</title>
+	<link rel="stylesheet" href="/css/app.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Baloo+Thambi" rel="stylesheet">
+</head>
+
+<body>
+	<section class="main-section">
+		<div class="inventory-form" id="inventoryForm" style="display: none;">
+		</div>
+		<div class="home-section" id="homeContainer">
+			<div class="home-left-container">
+				<div style="padding: 30px; background-color: rgba(255, 255, 255, 0.8);">
+					<h1 class="mt-0 ta-c">Shoot enemy ships, paint the territory and get to the top of the ranking!</h1>
+				</div>
+				<div id="homeContainerNews">
+				</div>
+			</div>
+			<div class="row">
+				<div class="landscape-only column jc-space-around">
+					<img class="mw-75 mt-0 block-center" src="/logo.png">
+					<h6 class="ta-c mt-12">
+						<a href="https://facebook.com/splashwarsio">facebook</a>
+						<span>&nbsp;|&nbsp;</span>
+						<a href="https://twitter.com/splashwarsio">twitter</a>
+						<span>&nbsp;|&nbsp;</span>
+						<a href="http://iogames.space">more io games</a>
+					</h6>
+				</div>
+				<form class="login-form" id="loginForm">
+					<span class="flex"></span>
+					<img class="mw-100 mt-4 block-center hide-landscape" src="/logo.png" alt="Splash Wars">
+					<h2 id="loginUserGreeting" class="mb-0 ta-c" style="display: none;"></h2>
+					<div class="input input--hoshi mt-0">
+						<input class="input__field input__field--hoshi" id="usernameInput" type="text" required="" name="username" value="" maxlength="10"
+						 autofocus>
+						<label class="input__label input__label--hoshi input__label--hoshi-color-1" for="usernameInput">
+							<span class="input__label-content input__label-content--hoshi">Your username</span>
+						</label>
+					</div>
+					<div class="play-buttons-container">
+						<button id="playButton" class="btn btn-primary btn-lg" disabled style="min-width: 270px;">Play</button>
+						<button id="loginButton" type="button" class="btn btn-lg btn-secondary mt-0 row align-items-center">Login &amp; Play</button>
+					</div>
+					<h5 id="loginUserOptions" class="ta-c mt-0 mb-4" style="display: none;">
+						<a href="javascript:void(0)" id="loginUserOptionsLogout">logout</a>
+					</h5>
+					<h6 class="ta-c mt-0 mb-0 hide-landscape">
+						<a href="https://facebook.com/splashwarsio">facebook</a>
+						<span>&nbsp;|&nbsp;</span>
+						<a href="https://twitter.com/splashwarsio">twitter</a>
+						<span>&nbsp;|&nbsp;</span>
+						<a href="http://iogames.space">more io games</a>
+					</h6>
+					<span class="flex"></span>
+					<div class="row align-items-center justify-center">
+						<a href="https://discord.gg/8sUWvNy" target="_blank" class="ta-c">
+							<img style="width: 120px;" src="/assets/img/join-on-discord.svg">
+						</a>
+						<a href="https://reddit.com/r/splashwars" target="_blank" class="ta-c">
+							<img style="width: 120px;" src="/assets/img/join-on-reddit.svg">
+						</a>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div id="gameContainer"></div>
+		<div id="chatRenderer" style="display: none;">
+			<div id="chatRendererMessageContainer">
+				<p class="chat-message" id="gameInputMessageTip">Press Enter to type a message.</p>
+			</div>
+			<div>
+				<p class="chat-message">
+					<span id="gameInputTypedMessage"></span>
+					<span class="animated infinite flash" id="gameInputTypedMessageBlink" style="display: none;">|</span>
+				</p>
+			</div>
+		</div>
+		<div class="noselect" id="uiRenderer" style="display: none; position: absolute; bottom: 0; width: 100%; justify-content: space-between; align-items: center; pointer-events: none;">
+			<div>
+				<h1 class="uiRendererPercentage ml-8 animated"></h1>
+				<a href="javascript:;" class="btnBackToMenu ml-8 d-block" style="pointer-events: initial;">open menu</a>
+			</div>
+			<div class="column m-0 w-250px mr-12">
+				<div id="cornerInstructions">
+					<h4 class="row align-items-center">
+						<img class="flipX ml-8" src="/assets/img/kb-arrow.svg" alt="Left keyboard arrow"> Move
+						<img src="/assets/img/kb-arrow.svg" alt="Right keyboard arrow">
+					</h4>
+					<h4>
+						<img class="mh-8" src="/assets/img/kb-space-shoot.svg" alt="Space keyboard Key">
+					</h4>
+				</div>
+				<div class="animated bar-container" id="uiRendererExpContainer">
+					<span class="pull-right z-index-10000 text-stroke" id="uiRendererWeaponName"></span>
+					<div id="uiRendererExpBarContainer"></div>
+				</div>
+				<div class="animated bar-container">
+					<span class="pull-right z-index-10000 text-stroke" id="uiRendererShipName">Shield</span>
+					<div class="animated m-0 w-250px mr-12" id="uiRendererAccPaintContainer">
+					</div>
+					<div class="item-bar-container" id="uiRendererItemBar">
+					</div>
+				</div>
+				<div class="animated bar-container" id="uiRendererTurboBarContainer">
+					<span class="pull-right z-index-10000 text-stroke">Turbo</span>
+					<div class="animated m-0 w-250px mr-12" id="uiRendererTurboBar">
+					</div>
+				</div>
+			</div>
+			<button class="mobile-fire-btn" id="mobileInputFireBtn" style="display: none;">
+				<img class="mobile-fire-btn-icon" id="mobileInputFireBtnIcon" src="/assets/img/shoot.svg">
+			</button>
+		</div>
+		<div class="noselect" id="rankingRenderer" style="display: none; position: absolute; top: 10px; right: 20px; width: 200px;">
+			<h3 class="ta-c mt-0 mb-0 ranking-items-heading">Top players</h3>
+			<div class="ranking-items-container" id="rankingRendererItemsContainer">
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+				<div class="ranking-item">
+					<span style="color: inherit;"></span>
+					<span style="color: inherit;"></span>
+				</div>
+			</div>
+		</div>
+		<div class="tutorial-renderer noselect" id="tutorialRenderer" style="display: none;">
+			<div class="animated tutorial-step" id="tutorialStep0" style="opacity: 0;">
+				<h1 class="tutorial-title">Welcome to Splash Wars!</h1>
+				<h2 class="tutorial-subtitle">
+					<span>Press</span>
+					<img class="flipX ml-8" src="/assets/img/kb-arrow.svg" alt="Left keyboard arrow">
+					<img class="ml-4 mr-8" src="/assets/img/kb-arrow.svg" alt="Right keyboard arrow">
+					<span>to control your ship.</span>
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep0Mobile" style="opacity: 0;">
+				<h1 class="tutorial-title">Welcome to Splash Wars!</h1>
+				<h2 class="tutorial-subtitle column ta-c">
+					<span>Swipe left or right to control your ship</span>
+					<img src="/assets/img/swipe.svg" alt="">
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep1" style="opacity: 0;">
+				<h1 class="tutorial-title">
+					<span>Shoot</span>
+					<img class="ml-12 mr-4" src="/assets/img/ships/tomcat.svg">
+					<span>players and</span>
+					<img class="ml-12 mr-4" src="/assets/img/drone-red.svg">
+					<span>drones!</span>
+				</h1>
+				<h2 class="tutorial-subtitle">
+					<span>Press</span>
+					<img class="mh-8" src="/assets/img/kb-space.svg" alt="Space keyboard Key">
+					<span>to shoot.</span>
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep1Mobile" style="opacity: 0;">
+				<h1 class="tutorial-title">
+					<span>Shoot</span>
+					<img class="ml-12 mr-4" src="/assets/img/ships/tomcat.svg">
+					<span>players and</span>
+					<img class="ml-12 mr-4" src="/assets/img/drone-red.svg">
+					<span>drones!</span>
+				</h1>
+				<h2 class="tutorial-subtitle column ta-c">
+					<span>Tap to shoot!</span>
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep2" style="opacity: 0;">
+				<h1 class="tutorial-title">
+					<span>Avoid enemy</span>
+					<img class="ml-12 mr-4" src="/assets/img/bullet.svg">
+					<span>bullets!</span>
+				</h1>
+				<h2 class="tutorial-subtitle">
+					<span>Press</span>
+					<img class="ml-8" src="/assets/img/kb-arrow-up.svg" alt="Up keyboard arrow">
+					<img class="ml-4 mr-8" src="/assets/img/kb-arrow-down.svg" alt="Down keyboard arrow">
+					<span>to speed up or brake.</span>
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep2Mobile" style="opacity: 0;">
+				<h1 class="tutorial-title">
+					<span>Avoid enemy</span>
+					<img class="ml-12 mr-4" src="/assets/img/bullet.svg">
+					<span>bullets!</span>
+				</h1>
+				<h2 class="tutorial-subtitle ta-c ml-12 mr-12">
+					<span style="max-width: 50%;">Swipe up and down to speed up or brake</span>
+					<img style="margin-top: 60px; transform: rotate(90deg);" src="/assets/img/swipe.svg" alt="Swipe">
+				</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep3" style="opacity: 0;">
+				<h1 class="tutorial-title">Paint as much as you can!</h1>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep3Mobile" style="opacity: 0;">
+				<h1 class="tutorial-title">Paint as much as you can!</h1>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep4" style="opacity: 0;">
+				<h1 class="tutorial-title">That's it!</h1>
+				<h2 class="tutorial-subtitle">Good luck, and remember to try and reach the top of the ranking!</h2>
+			</div>
+			<div class="animated tutorial-step" id="tutorialStep4Mobile" style="opacity: 0;">
+				<h1 class="tutorial-title">That's it!</h1>
+				<h2 class="tutorial-subtitle ta-c">Good luck, and remember to try and reach the top of the ranking!</h2>
+			</div>
+		</div>
+	</section>
+	<!-- Start of Async Drift Code -->
+	<script>
+		!function () {
+			var t;
+			if (t = window.driftt = window.drift = window.driftt || [], !t.init) return t.invoked ? void (window.console && console.error && console.error("Drift snippet included twice.")) : (t.invoked = !0,
+				t.methods = ["identify", "config", "track", "reset", "debug", "show", "ping", "page", "hide", "off", "on"],
+				t.factory = function (e) {
+					return function () {
+						var n;
+						return n = Array.prototype.slice.call(arguments), n.unshift(e), t.push(n), t;
+					};
+				}, t.methods.forEach(function (e) {
+					t[e] = t.factory(e);
+				}), t.load = function (t) {
+					var e, n, o, i;
+					e = 3e5, i = Math.ceil(new Date() / e) * e, o = document.createElement("script"),
+						o.type = "text/javascript", o.async = !0, o.crossorigin = "anonymous", o.src = "https://js.driftt.com/include/" + i + "/" + t + ".js",
+						n = document.getElementsByTagName("script")[0], n.parentNode.insertBefore(o, n);
+				});
+		}();
+		drift.SNIPPET_VERSION = '0.3.1';
+		drift.load('YOUR_DRIFT_ID');
+	</script>
+	<!-- End of Async Drift Code -->
+	<!-- GameAnalytics -->
+	<script>
+		window.GameAnalytics = window.GameAnalytics || function () { (GameAnalytics.q = GameAnalytics.q || []).push(arguments) };
+		GameAnalytics("initialize", "YOUR_GAME_ANALYTICS_GAME_KEY", "YOUR_GAME_ANALYTICS_SECRET_KEY");
+	</script>
+	<script async src='/js/GameAnalytics-2.1.2.min.js'></script>
+	<!-- End GameAnalytics -->
+	<script src="https://cdn.ravenjs.com/3.17.0/raven.min.js" crossorigin="anonymous"></script>
+	<script>
+		Raven.config('YOUR_SENTRY_DSN').install();
+	</script>
+	<!-- Load the game -->
+	<script src="/js/app.min.js"></script>
+	<!-- Load Google Analytics -->
+	<script>
+		(function (i, s, o, g, r, a, m) {
+			i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+				(i[r].q = i[r].q || []).push(arguments)
+			}, i[r].l = 1 * new Date(); a = s.createElement(o),
+				m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+		})(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+		ga('create', 'YOUR_GOOGLE_ANALYTICS_ID', 'auto');
+		ga('send', 'pageview');
+	</script>
+	<!-- Load OneSignal SDK -->
+	<script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async></script>
+	<script>
+		var OneSignal = window.OneSignal || [];
+		OneSignal.push(["init", {
+			appId: "YOUR_ONESIGNAL_APP_ID",
+			autoRegister: false,
+			notifyButton: {
+				enable: false
+			},
+			welcomeNotification: {
+				"title": "Welcome to the club!",
+				"message": "You\'ll receive notifications like these when there are updates."
+			}
+		}]);
+	</script>
+	<!-- Hotjar Tracking Code for splashwars.io -->
+	<script>
+		(function (h, o, t, j, a, r) {
+			h.hj = h.hj || function () { (h.hj.q = h.hj.q || []).push(arguments) };
+			h._hjSettings = { hjid: 'YOUR_HOTJAR_ID', hjsv: 6 };
+			a = o.getElementsByTagName('head')[0];
+			r = o.createElement('script'); r.async = 1;
+			r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+			a.appendChild(r);
+		})(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+	</script>
+</body>
+
+</html>

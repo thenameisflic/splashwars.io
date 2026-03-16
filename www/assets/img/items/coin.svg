@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="32"
+   height="32"
+   viewBox="0 0 8.4666659 8.4666659"
+   version="1.1"
+   id="svg4670"
+   inkscape:version="0.92.1 unknown"
+   sodipodi:docname="coin.svg">
+  <defs
+     id="defs4664" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="3.959798"
+     inkscape:cx="10.389147"
+     inkscape:cy="1.7123767"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="px"
+     inkscape:window-width="1920"
+     inkscape:window-height="1056"
+     inkscape:window-x="1366"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata4667">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-288.53334)">
+    <circle
+       style="opacity:1;fill:#1d1d1d;fill-opacity:1;stroke:none;stroke-width:4.34267044;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path5215"
+       cx="4.2333331"
+       cy="292.76666"
+       r="4.2333331" />
+    <circle
+       r="3.3828866"
+       cy="292.76666"
+       cx="4.2333331"
+       id="circle5901"
+       style="opacity:1;fill:#ffcc00;fill-opacity:1;stroke:none;stroke-width:3.47025895;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
+    <g
+       aria-label="$"
+       style="font-style:normal;font-weight:normal;font-size:6.89177895px;line-height:4.3073616px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.40851668;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="text5905">
+      <path
+         d="m 4.0340822,293.31729 q -0.3032383,-0.10337 -0.5513423,-0.20675 -0.2481041,-0.11027 -0.4272903,-0.26189 -0.1791863,-0.15162 -0.282563,-0.35837 -0.096485,-0.21365 -0.096485,-0.51689 0,-0.46864 0.2894548,-0.78566 0.2894547,-0.32391 0.8270134,-0.44107 v -0.55824 q 0.062026,-0.0138 0.1929698,-0.0344 0.1309438,-0.0207 0.2687794,-0.0207 0.2687794,0 0.4203985,0.0965 0.1516192,0.0896 0.1516192,0.39284 v 0.0896 q 0.4272903,0.0551 0.6822861,0.22054 0.2618876,0.1654 0.2618876,0.45485 0,0.17919 -0.082701,0.31013 -0.082701,0.12406 -0.1998616,0.21365 -0.1516191,-0.0965 -0.4066149,-0.1654 -0.2549958,-0.0758 -0.5582341,-0.0758 -0.3101301,0 -0.4548574,0.0896 -0.1447274,0.0827 -0.1447274,0.21364 0,0.10338 0.089593,0.1723 0.089593,0.062 0.2687793,0.11716 l 0.3652643,0.11716 q 0.6478272,0.20675 0.9924162,0.53067 0.3514807,0.31702 0.3514807,0.86836 0,0.46864 -0.2963465,0.79945 -0.2963465,0.32391 -0.8683641,0.44107 v 0.55134 q -0.062026,0.0138 -0.1929698,0.0345 -0.1309438,0.0207 -0.2687794,0.0207 -0.2687794,0 -0.4203985,-0.0965 -0.1516192,-0.0896 -0.1516192,-0.39283 v -0.0689 q -0.248104,-0.0276 -0.4548574,-0.0896 -0.1998616,-0.062 -0.3514807,-0.15851 -0.1447274,-0.0965 -0.2274287,-0.22743 -0.082701,-0.13094 -0.082701,-0.29635 0,-0.19986 0.1171603,-0.33769 0.1171602,-0.14473 0.2549958,-0.22054 0.1929698,0.15162 0.468641,0.26189 0.2825629,0.11027 0.6133683,0.11027 0.3376972,0 0.4755327,-0.10338 0.1378356,-0.10338 0.1378356,-0.24121 0,-0.13784 -0.1102684,-0.20676 -0.1102685,-0.0758 -0.3101301,-0.14472 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Baloo Thambi';-inkscape-font-specification:'Baloo Thambi';fill:#ffffff;stroke:#000000;stroke-width:0.40851668;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path4486" />
+    </g>
+  </g>
+</svg>

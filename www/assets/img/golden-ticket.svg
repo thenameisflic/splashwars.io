@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="18"
+   height="18"
+   viewBox="0 0 18 18"
+   version="1.1"
+   id="svg24"
+   sodipodi:docname="golden-ticket.svg"
+   inkscape:version="0.92.1 unknown">
+  <metadata
+     id="metadata28">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Splash-Wars-Tickets</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="708"
+     inkscape:window-height="480"
+     id="namedview26"
+     showgrid="false"
+     inkscape:zoom="5.6568542"
+     inkscape:cx="14.844408"
+     inkscape:cy="-6.0974567"
+     inkscape:window-x="273"
+     inkscape:window-y="53"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg24" />
+  <defs
+     id="defs12">
+    <style
+       id="style2">
+      .a {
+        fill: #fff;
+        stroke: #8f5600;
+        stroke-width: 0.75px;
+      }
+
+      .a, .b, .c {
+        stroke-miterlimit: 10;
+      }
+
+      .b, .c {
+        stroke: #fff;
+        stroke-width: 0.25px;
+      }
+
+      .b {
+        fill: url(#a);
+      }
+
+      .c {
+        fill: url(#b);
+      }
+    </style>
+    <linearGradient
+       id="a"
+       x1="9"
+       y1="17"
+       x2="9"
+       y2="1"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#d28509"
+         id="stop4" />
+      <stop
+         offset="0.5"
+         stop-color="#fbd842"
+         id="stop6" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="b"
+       x1="9"
+       y1="13.38"
+       x2="9"
+       y2="4.62"
+       gradientTransform="translate(9 -3.73) rotate(45)"
+       xlink:href="#a" />
+  </defs>
+  <title
+     id="title14">Splash-Wars-Tickets</title>
+  <g
+     id="g22">
+    <path
+       class="a"
+       d="M16.59,6.69,14.94,5a1.4,1.4,0,0,1-2-2L11.31,1.41a1.4,1.4,0,0,0-2,0L1.41,9.33a1.4,1.4,0,0,0,0,2L3.06,13a1.4,1.4,0,0,1,2,2l1.65,1.65a1.4,1.4,0,0,0,2,0l7.92-7.92A1.4,1.4,0,0,0,16.59,6.69Z"
+       id="path16" />
+    <path
+       class="b"
+       d="M16.59,6.69,14.94,5a1.4,1.4,0,0,1-2-2L11.31,1.41a1.4,1.4,0,0,0-2,0L1.41,9.33a1.4,1.4,0,0,0,0,2L3.06,13a1.4,1.4,0,0,1,2,2l1.65,1.65a1.4,1.4,0,0,0,2,0l7.92-7.92A1.4,1.4,0,0,0,16.59,6.69Zm-7.54,7a1.18,1.18,0,0,1-1.67,0L4.27,10.61a1.18,1.18,0,0,1,0-1.67L8.95,4.27a1.18,1.18,0,0,1,1.67,0l3.12,3.12a1.18,1.18,0,0,1,0,1.67Z"
+       id="path18" />
+    <rect
+       class="c"
+       x="5.21"
+       y="6.32"
+       width="7.57"
+       height="5.37"
+       rx="0.48"
+       ry="0.48"
+       transform="translate(-3.73 9) rotate(-45)"
+       id="rect20" />
+  </g>
+</svg>

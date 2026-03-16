@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="35"
+   height="35"
+   viewBox="0 0 35 35.000001"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.92.0 unknown"
+   sodipodi:docname="drone-explosive.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="11.2"
+     inkscape:cx="12.0119"
+     inkscape:cy="7.4268536"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="px"
+     inkscape:window-width="1301"
+     inkscape:window-height="744"
+     inkscape:window-x="1431"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-1017.3622)">
+    <g
+       id="body"
+       transform="rotate(-60,17.52866,1034.8634)"
+       inkscape:transform-center-x="0.14644027"
+       inkscape:transform-center-y="0.012275354">
+      <animateTransform
+         begin="0s"
+         dur="2s"
+         type="rotate"
+         from="0 17 1034"
+         to="360 17 1034"
+         fill="freeze"
+         attributeName="transform"
+         repeatCount="indefinite" />
+      <path
+         inkscape:transform-center-x="-0.1163011"
+         transform="matrix(0.79713898,-0.44941507,0.44357918,0.78678771,-456.10467,229.43364)"
+         inkscape:transform-center-y="-0.38276017"
+         d="m 34.962831,1043.733 c -0.755524,1.3086 -14.846524,9.444 -16.357572,9.444 -1.511048,0 -15.6020487,-8.1354 -16.3575726,-9.444 -0.7555239,-1.3086 -0.7555238,-17.5795 10e-8,-18.8881 0.7555239,-1.3086 14.8465245,-9.4441 16.3575725,-9.4441 1.511048,0 15.602049,8.1355 16.357572,9.4441 0.755524,1.3086 0.755524,17.5795 0,18.8881 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0.08"
+         inkscape:flatsided="true"
+         sodipodi:arg2="1.0471976"
+         sodipodi:arg1="0.52359878"
+         sodipodi:r2="9.4440479"
+         sodipodi:r1="18.888098"
+         sodipodi:cy="1034.2889"
+         sodipodi:cx="18.605259"
+         sodipodi:sides="6"
+         id="path838"
+         style="opacity:1;fill:#1d1d1d;fill-opacity:1;stroke:none;stroke-width:3.00094485;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:type="star" />
+      <path
+         inkscape:transform-center-x="-0.28124442"
+         sodipodi:type="star"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:3.00094485;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path850"
+         sodipodi:sides="6"
+         sodipodi:cx="18.605259"
+         sodipodi:cy="1034.2889"
+         sodipodi:r1="18.888098"
+         sodipodi:r2="9.4440479"
+         sodipodi:arg1="0.52359878"
+         sodipodi:arg2="1.0471976"
+         inkscape:flatsided="true"
+         inkscape:rounded="0.08"
+         inkscape:randomized="0"
+         d="m 34.962831,1043.733 c -0.755524,1.3086 -14.846524,9.444 -16.357572,9.444 -1.511048,0 -15.6020487,-8.1354 -16.3575726,-9.444 -0.7555239,-1.3086 -0.7555238,-17.5795 10e-8,-18.8881 0.7555239,-1.3086 14.8465245,-9.4441 16.3575725,-9.4441 1.511048,0 15.602049,8.1355 16.357572,9.4441 0.755524,1.3086 0.755524,17.5795 0,18.8881 z"
+         inkscape:transform-center-y="-0.32611895"
+         transform="matrix(0.62359423,-0.35157313,0.34700776,0.61549652,-352.82813,404.83449)" />
+      <path
+         inkscape:transform-center-x="-0.36045151"
+         transform="matrix(0.46091281,-0.25985577,0.2564814,0.45492761,-256.09178,569.25916)"
+         inkscape:transform-center-y="-0.2696715"
+         d="m 34.962831,1043.733 c -0.755524,1.3086 -14.846524,9.444 -16.357572,9.444 -1.511048,0 -15.6020487,-8.1354 -16.3575726,-9.444 -0.7555239,-1.3086 -0.7555238,-17.5795 10e-8,-18.8881 0.7555239,-1.3086 14.8465245,-9.4441 16.3575725,-9.4441 1.511048,0 15.602049,8.1355 16.357572,9.4441 0.755524,1.3086 0.755524,17.5795 0,18.8881 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0.08"
+         inkscape:flatsided="true"
+         sodipodi:arg2="1.0471976"
+         sodipodi:arg1="0.52359878"
+         sodipodi:r2="9.4440479"
+         sodipodi:r1="18.888098"
+         sodipodi:cy="1034.2889"
+         sodipodi:cx="18.605259"
+         sodipodi:sides="6"
+         id="visor"
+         style="opacity:1;fill:#1a1a1a;fill-opacity:1;stroke:none;stroke-width:3.00094485;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:type="star" />
+    </g>
+  </g>
+</svg>

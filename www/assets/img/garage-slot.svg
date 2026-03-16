@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="18"
+   height="18"
+   viewBox="0 0 18 18"
+   version="1.1"
+   id="svg24"
+   sodipodi:docname="garage-slot.svg"
+   inkscape:version="0.92.1 r15371">
+  <metadata
+     id="metadata28">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Splash-Wars-Tickets</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     id="namedview26"
+     showgrid="false"
+     inkscape:zoom="22.627417"
+     inkscape:cx="11.344704"
+     inkscape:cy="10.150495"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g22" />
+  <defs
+     id="defs12">
+    <style
+       id="style2">
+      .a {
+        fill: #fff;
+        stroke: #8f5600;
+        stroke-width: 0.75px;
+      }
+
+      .a, .b, .c {
+        stroke-miterlimit: 10;
+      }
+
+      .b, .c {
+        stroke: #fff;
+        stroke-width: 0.25px;
+      }
+
+      .b {
+        fill: url(#a);
+      }
+
+      .c {
+        fill: url(#b);
+      }
+    </style>
+    <linearGradient
+       id="a"
+       x1="9"
+       y1="17"
+       x2="9"
+       y2="1"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#d28509"
+         id="stop4" />
+      <stop
+         offset="0.5"
+         stop-color="#fbd842"
+         id="stop6" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="b"
+       x1="9"
+       y1="13.38"
+       x2="9"
+       y2="4.62"
+       gradientTransform="translate(9 -3.73) rotate(45)"
+       xlink:href="#a" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#a"
+       id="linearGradient5061"
+       x1="19.48963"
+       y1="10.089243"
+       x2="23.997437"
+       y2="-2.9038448"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.5,0,0,0.5,2.6698057,10.987864)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#a"
+       id="linearGradient5208"
+       x1="8.7505007"
+       y1="10.79646"
+       x2="16.882229"
+       y2="-1.0475795"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.04658434,0.0227911,-0.0227911,0.04658434,0.15680783,1051.3687)" />
+  </defs>
+  <title
+     id="title14">Splash-Wars-Tickets</title>
+  <g
+     id="g22">
+    <g
+       id="g5792"
+       transform="translate(-0.13258252,0.53033009)">
+      <g
+         inkscape:label="Camada 1"
+         id="layer1"
+         transform="matrix(17.320592,-8.4739922,8.4739922,17.320592,-8911.9992,-18208.985)">
+        <path
+           inkscape:connector-curvature="0"
+           id="path4329"
+           d="m 0.33918453,1051.4995 c -0.0609958,-0.033 -0.18359455,-0.083 -0.19653154,-0.076 -0.0167103,0.01 -0.00418,0.1989 0.013391,0.2181 l -9.4654e-4,5e-4 0.039175,0.051 c -0.0518691,0.069 -0.12290928,0.1863 -0.12290928,0.2032 0,0.016 0.06761378,0.1282 0.11912818,0.1979 l -0.0353426,0.046 8.6534e-4,5e-4 c -0.017556,0.019 -0.0300374,0.2085 -0.013336,0.2181 0.0167153,0.01 0.21483399,-0.076 0.22828283,-0.098 l 7.7435e-4,5e-4 0.0948289,-0.124 c 0.13355656,-0.043 0.4584312,-0.2082 0.45843119,-0.2419 0,-0.033 -0.30965205,-0.1907 -0.44862968,-0.2384 l -0.10464868,-0.1369 -7.6653e-4,4e-4 c -0.003067,0 -0.013982,-0.013 -0.031766,-0.022 z"
+           style="fill:url(#linearGradient5208);fill-opacity:1;stroke:#8f5600;stroke-width:0.02593036;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" />
+      </g>
+      <path
+         id="visor"
+         d="m 10.186971,3.2159032 c -0.05785,0.020001 -0.09739,0.042375 -0.116242,0.066499 -0.1097091,0.1403537 0.10961,0.8416167 0.45271,1.6712184 0.253185,-0.028964 1.389526,0.2667165 1.450568,0.3962256 0.06171,0.130938 -0.444087,1.2171205 -0.622456,1.3756491 0.446589,0.8559654 0.880674,1.5364634 1.068535,1.5414263 0.489578,0.012938 3.957779,-4.4233755 3.769816,-4.8221663 C 16.013682,3.070889 11.054723,2.9157765 10.186963,3.2159017 Z"
+         style="fill:#ffffff;fill-opacity:1;stroke-width:0.31400648"
+         inkscape:connector-curvature="0" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:20px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:url(#linearGradient5061);fill-opacity:1;stroke:#8f5600;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       x="8.6139221"
+       y="19.501728"
+       id="text5053"><tspan
+         sodipodi:role="line"
+         id="tspan5051"
+         x="8.6139221"
+         y="19.501728"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans';fill:url(#linearGradient5061);fill-opacity:1;stroke:#8f5600;stroke-width:0.5;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1">+</tspan></text>
+  </g>
+</svg>
